@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.starvisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BackgroundRendererMixin",
+    "GameRendererMixin",
+    "InGameOverlayRendererMixin",
+    "HeldItemRendererMixin",
+    "ItemEntityRendererMixin",
+    "ItemEntityRenderStateMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}

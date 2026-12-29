@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "starvisuals",
+  "version": "${version}",
+  "name": "Star Visuals",
+  "description": "Визуальный мод: меню на Right Shift, туман, эффекты ударов, HUD, физика предметов.",
+  "authors": ["Star"],
+  "icon": "assets/starvisuals/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.starvisuals.StarVisuals"] },
+  "mixins": ["starvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
